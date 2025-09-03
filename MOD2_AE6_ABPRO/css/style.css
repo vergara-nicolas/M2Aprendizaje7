@@ -1,0 +1,18 @@
+.movie-thumb {
+  height: 210px;
+  object-fit: cover;
+}
+
+#reserveModal .modal-content,
+#confirmModal .modal-content {
+  border-radius: 1rem;
+}
+
+#totalChip {
+  padding: .5rem .75rem;
+  border-radius: .5rem;
+}
+
+@media (max-width: 576px) {
+  .movie-thumb { height: 160px; }
+}
